@@ -12,8 +12,8 @@ Agente de Aprendizaje por Refuerzo Profundo para la version de Atari de Mario Br
 
 ```text
 retro-rl/
-├── train.py            # Script de entrenamiento paralelo en GPU
+├── train.py            # Script de entrenamiento paralelo (para GPU)
 ├── watch.py            # Visualización en tiempo real del agente entrenado
-├── requirements.txt    # Dependencias del proyecto
-├── .gitignore          # Exclusión de entornos, logs y modelos pesados
-└── README.md           # Documentación
+├── requirements.txt    
+├── .gitignore          
+└── README.md           
